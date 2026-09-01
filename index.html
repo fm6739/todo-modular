@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مدیریت کارهای روزانه (ماژولار)</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="todo-card">
+        <header class="todo-header">
+            <h1>لیست کارهای روزانه</h1>
+            <p class="subtitle">پروژه ماژولار با جاوااسکریپت مدرن</p>
+        </header>
+
+        <form id="todo-form" class="todo-form">
+            <input type="text" id="task-input" placeholder="کار جدیدی برای انجام داری؟ بنویس..." autocomplete="off" />
+            <button type="submit" id="add-btn">افزودن</button>
+        </form>
+
+        <div class="filter-section">
+            <span id="task-count">تعداد کارها: ۰</span>
+        </div>
+
+        <ul id="task-list" class="task-list">
+            <!-- تسک‌ها به صورت داینامیک توسط جاوااسکریپت اینجا اضافه می‌شوند -->
+        </ul>
+    </div>
+
+    <!-- خیلی مهم: type="module" برای فعال شدن ES Modules -->
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
